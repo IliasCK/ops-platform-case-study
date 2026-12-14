@@ -18,8 +18,8 @@ gardening, much of it as a subcontractor in aged care.** Designed, built and run
 
 ## The problem
 The business ran its week in Monday.com boards, spreadsheets and phone calls:
-- **~320 cleaning and care clients** and **~245 gardening clients**, about **40 workers** across two companies, and roughly
-  **2,000 rostered hours a month**, growing month on month.
+- **~320 cleaning and care clients** and **~245 gardening clients**, **60+ workers** across two companies, and around
+  **600 rostered hours a week** of cleaning alone, growing month on month.
 - Who is free, near and qualified for a new client? Did the worker actually arrive? How many hours did each worker do this
   fortnight? Which gardening clients are overdue, and which crew goes where tomorrow? All answered by hand.
 - As an aged-care subcontractor, the company also needs reliable records of visits, notes and changes.
@@ -83,7 +83,7 @@ flowchart LR
   resumable steps that fit the free plan's limits.
 
 ## My role
-Sole developer and, in practice, head of technology: requirements with the office and owners, design, code, tests, deploys,
+Sole developer and technology lead: requirements with the office and owners, design, code, tests, deploys,
 security, documentation, supplier choices and the technology roadmap (aged-care compliance features, per-person sign-in,
 backups, GPS tracking for gardening vans).
 
