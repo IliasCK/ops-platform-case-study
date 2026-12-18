@@ -48,6 +48,14 @@ The business ran its week in Monday.com boards, spreadsheets and phone calls:
   a person confirms it.
 - Crews whiteboard, one-off jobs, a Google Earth day file, reports and the owner's Growth page.
 
+**CordPal: care partner coordination** *(in production, not in the demos: it holds care partners' working data)*
+- Tracks the **other services** each aged-care client receives (podiatry, physiotherapy, nursing, OT…), who provides them
+  and when, including repeating appointments.
+- Each **care partner** gets a private link showing only their clients: what needs attention ("did it happen?"), today,
+  the next 7 days, follow-up tasks, and a map to plan the day's visits.
+- The office sees everyone, week by week, plus **contracts** (who has signed, who hasn't).
+- Clients come from Monday.com; care partners are set up from the board's groups.
+
 ![Worker link on a phone](screenshots/rostpal-worker-link.png) ![GardPal map](screenshots/gardpal-pin.png)
 
 ## How it's built
@@ -95,6 +103,7 @@ backups, GPS tracking for gardening vans).
 |---|---|
 | ![The Pals start page](screenshots/pals-start.png) | ![Quick search (Ctrl+K)](screenshots/rostpal-search.png) |
 | ![GardPal map](screenshots/gardpal-map.png) | ![Due dates](screenshots/gardpal-due.png) |
-| ![Crews](screenshots/gardpal-crews.png) | |
+| ![Crews](screenshots/gardpal-crews.png) | ![CordPal office home](screenshots/cordpal-home.png) |
+| ![CordPal week](screenshots/cordpal-week.png) | ![A care partner's link on a phone](screenshots/cordpal-partner.png) |
 
 *The production code is private. These demos and screenshots use made-up people and addresses only.*
