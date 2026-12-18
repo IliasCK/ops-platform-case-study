@@ -3,11 +3,14 @@
 **Rostering, worker check-in and gardening crew planning for a Melbourne company that delivers cleaning, care support and
 gardening, much of it as a subcontractor in aged care.** Designed, built and run by me, as the company's only developer.
 
-**Try the live demos** (made-up data, reset every night, password **`demo`**):
+**Live demos.** The demos below are copies of a system running in production: the live version is used every day by the
+office and field staff of a home care and cleaning provider in Melbourne. The demos run the same code with made-up data,
+reset every night, so anyone can try the product without touching real clients. Password: **`demo`**.
 
 | App | What to try |
 |---|---|
-| **[RostPal](https://rostpal-demo.i-c-kolovos.workers.dev/)**: rostering | Add a job, open *Find a worker*, look at *Hours* and *Reports*, export the roster to Excel |
+| **[The Pals](https://pals-demo.i-c-kolovos.workers.dev/)**: start page | Pick an app; each card says how it signs in |
+| **[RostPal](https://rostpal-demo.i-c-kolovos.workers.dev/)**: rostering | Add a job, press **Ctrl+K** to find anyone, open *Find a worker*, look at *Hours* and *Reports*, export the roster to Excel; on a phone the roster shows one day at a time |
 | **[A worker's own link](https://rostpal-demo.i-c-kolovos.workers.dev/)**: (from *Worker links* in RostPal) | Check in and out of today's visit, leave a note for the office |
 | **[GardPal](https://gardpal-demo.i-c-kolovos.workers.dev/map)**: gardening crews | Click a pin, put a client on a crew for a day, *Update due dates*, *Copy for WhatsApp* |
 
@@ -90,6 +93,7 @@ backups, GPS tracking for gardening vans).
 ## More screenshots
 | | |
 |---|---|
+| ![The Pals start page](screenshots/pals-start.png) | ![Quick search (Ctrl+K)](screenshots/rostpal-search.png) |
 | ![GardPal map](screenshots/gardpal-map.png) | ![Due dates](screenshots/gardpal-due.png) |
 | ![Crews](screenshots/gardpal-crews.png) | |
 
